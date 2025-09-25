@@ -78,7 +78,7 @@ const ControlePonto: React.FC = () => {
   };
 
   const abrirModalHorario = (funcionario: Funcionario) => {
-    const registro = registros.find(r => r.funcionarioId === funcionario.id);
+    const registro = registros.find(r => r.funcionarioId === funcionario.id) || null;
     setShowModalHorario({ funcionario, registro });
     setHorarioData({
       horaEntrada: registro?.horaEntrada || '08:00',
